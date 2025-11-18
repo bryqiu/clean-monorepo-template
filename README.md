@@ -1,2 +1,2 @@
 # clean-monorepo-template
-monorepo-template
+Monorepo 起手模板
